@@ -10,10 +10,11 @@ redirect_from:
 
 **Pu Yuanhao** is currently a (6th-year) full-time Ph.D. student in [School of Artificial Intelligence & Data Science](https://saids.ustc.edu.cn) (formerly named as School of Data Science), University of Science and Technology of China (USTC), under the supervison of [Prof.Defu Lian](https://faculty.ustc.edu.cn/liandefu). He got his B.S. degree from [School of Mathematical Sciences](https://math.ustc.edu.cn/), University of Science and Technology of China (USTC) in Jun. 2021.
 
-His research interest mainly focus on **Machine Learning Theories** and its applications on **Recommender Systems**, especially **Consistency** properties for theoretical understandings of loss formulation and model design.
+His research interests mainly focus on **Statistical Learning Theories** and their applications on **Recommender Systems**, especially new theoretical understandings and model designs on **Reranking Stage** within the multi-stage recommender cascade.
 
 Recent Updates
 ------
+- 2026.12.17: Three papers accepted by ICLR2027.
 - 2026.11.14: Two papers accepted by KDD2027 ADS Track.
 - 2026.08.11: One paper accepted by CIKM2026.
 - 2026.07.30: Several recent works have been released on arXiv: [DIRECTOR](http://arxiv.org/abs/2607.26418), [PSG](https://arxiv.org/abs/2607.26427) and [CDPI](https://arxiv.org/pdf/2607.26608).
@@ -29,7 +30,7 @@ Educations
 ------
 - 2021.9-till now: Ph.D., School of Artificial Intelligence & Data Science, University of Science and Technology of China (majoring in Data Science (Computer Science and Technology), transferred from M.Eng. of Computer Technology with a successive postgraduate-doctoral program in Sep. 2023)
   
-- 2017.9-2021.6: B.S., School of Mathematical Sciences, University of Science and Technology of China (majoring in Probablilty & Statistics)
+- 2017.9-2021.6: B.S., School of Mathematical Sciences, University of Science and Technology of China (majoring in Probablilties & Statistics)
 
 Public Services
 ------
@@ -44,9 +45,11 @@ Publications
 
 **Yuanhao Pu**, Chenghao Zhang, Chao Feng\*, Xiang Li, Defu Lian. *DIRECTOR: Dynamic Index-based Recommendation with Transport-Optimized Retrieval* arXiv preprint 	arXiv:2607.26418, 2026.
 
-**Yuanhao Pu**, Defu Lian\*, Enhong Chen. *Beyond Surrogates: A Quantitative Analysis for Inter-Metric Relationships* arXiv preprint arXiv:2603.07671, 2026.
+**Yuanhao Pu**, Defu Lian\*, Enhong Chen. *Beyond Surrogates: A Quantitative Analysis for Inter-Metric Relationships* ICLR 2027, accepted.
 
-**Yuanhao Pu**, Defu Lian\*, Enhong Chen. *Is Softmax Loss All You Need? A Principled Analysis of Softmax-family Loss* arXiv preprint arXiv:2601.22745, 2026.
+**Yuanhao Pu**, Defu Lian\*, Enhong Chen. *Is Softmax Loss All You Need? A Principled Analysis of Softmax-family Loss* ICLR 2027, accepted.
+
+Zixin Feng\+, **Yuanhao Pu**\+, Defu Lian\*. *Ranking is not Scoring: From A Permutation Space Perspective* ICLR 2027, accepted.
 
 Chenghao Zhang\+, Chao Feng\*\+, **Yuanhao Pu**\+, Xunyong Yang, Wenhui Yu, Xiang Li, Yongqi Liu, Lantao Hu, Kaiqiao Zhan, Han Li, Kun Gai. *SOLAR: SVD-Optimized Lifelong Attention for Recommendation* arXiv preprint arXiv:2603.02561, 2026.
 
